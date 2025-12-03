@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Roman</h1>
-<h3 align="center">A Passionate Blockchain Developer from [Your Location]</h3>
+<h3 align="center">A Passionate Blockchain Developer</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7FF&center=true&vCenter=true&width=435&lines=Building+on+Ethereum+%26+Solana;Smart+Contract+Auditor;DeFi+Enthusiast;Web3+Full-Stack+Developer" alt="Typing SVG" /></a>
