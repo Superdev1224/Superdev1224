@@ -1,5 +1,4 @@
-<h1 align="center">👋 Hi, I'm Roman</h1>
-<h3 align="center">A Passionate Blockchain Developer</h3>
+<h1 align="center">A Passionate Blockchain Developer</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7FF&center=true&vCenter=true&width=435&lines=Building+on+Ethereum+%26+Solana;Smart+Contract+Auditor;DeFi+Enthusiast;Web3+Full-Stack+Developer" alt="Typing SVG" /></a>
@@ -11,13 +10,6 @@
 ## 🚀 About Me
 
 I'm a blockchain developer with a strong passion for decentralized technologies, smart contracts, and the future of Web3. I enjoy tackling complex challenges and building secure, efficient, and user-friendly dApps that push the boundaries of what's possible.
-
-- 🔭 I’m currently working on **[@Current Project/Company]**
-- 🌱 I’m currently learning **[@What you're learning, e.g., ZK-Proofs, StarkNet, Move]**
-- 👯 I’m looking to collaborate on **innovative DeFi, NFT, or DAO projects**
-- 💬 Ask me about **Solidity, Smart Contract Security, Ethereum, Hardhat, and DeFi mechanics**
-- 📫 How to reach me: **[Your Email]**
-- ⚡ Fun fact: **I believe in a decentralized future and that code is law.**
 
 ---
 
